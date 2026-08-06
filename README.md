@@ -39,4 +39,53 @@ An AI-powered study assistant built using **Python**, **Streamlit**, and **Googl
 - python-dotenv
 
 ---
+🎯 Future Enhancements
+Voice Input
+AI Image Generation
+Speech-to-Text
+OCR Notes Scanner
+Mobile Application
+Cloud Database
+User Login Authentication
+Progress Tracking
+AI Study Planner
+Spaced Repetition Algorithm
+👩‍💻 Author
+
+Neha Naidu
+
+Master of Computer Applications (MCA)
+
+AI Flashcard Generator Project
+
+📜 License
+
+This project is licensed under the MIT License.
+
+MIT License
+
+Copyright (c) 2026
+
+Permission is hereby granted, free of charge,
+to any person obtaining a copy of this software
+and associated documentation files...
+⭐ Project Highlights
+
+✅ AI-Powered Learning
+
+✅ Gemini Integration
+
+✅ Flashcards
+
+✅ Quiz Generation
+
+✅ PDF Export
+
+✅ Notes Upload
+
+✅ SQLite Database
+
+✅ Interactive Dashboard
+
+✅ Streamlit Web App
 
