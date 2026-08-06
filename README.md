@@ -50,6 +50,7 @@ User Login Authentication
 Progress Tracking
 AI Study Planner
 Spaced Repetition Algorithm
+
 👩‍💻 Author
 
 Neha Naidu
